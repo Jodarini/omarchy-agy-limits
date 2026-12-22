@@ -1,0 +1,6 @@
+[Unit]
+Description=Patch Omarchy Antigravity (agy) usage limits with Gemini quotas
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/omarchy-agy-patch-limits

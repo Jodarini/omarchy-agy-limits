@@ -1,0 +1,8 @@
+[Unit]
+Description=Watch Omarchy Antigravity usage state for limit patching
+
+[Path]
+PathChanged=%h/.local/state/omarchy/agents/usage/agy.json
+
+[Install]
+WantedBy=default.target
